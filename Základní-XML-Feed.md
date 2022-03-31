@@ -1,4 +1,9 @@
-## Specifikace základního XML feedu
+## Základní XML feed
+
+Základní XML feed slouží pro vytvoření produktových karet a produktů v určených jakostech. Zároveň obsahuje i dostupné množství.
+Pokud váš systém neumí rychle generovat tento feed, lze tvořit i dostupnostní feed v častějších intervalech.
+
+## Specifikace
 
 ```xml
 <SHOP>
