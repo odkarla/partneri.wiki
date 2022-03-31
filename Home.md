@@ -1,1 +1,3 @@
-www.OdKarla.cz
+[[1. Základní XML Feed]]
+
+[[2. Dostupnostní XML feed]]
