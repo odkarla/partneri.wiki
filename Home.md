@@ -2,4 +2,4 @@
 
 [[2. Dostupnostní XML feed]]
 
-[[3. Prodané položky XML feed]]
+[[3. Prodané položky JSON feed]]
