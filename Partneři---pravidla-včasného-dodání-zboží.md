@@ -1,1 +1,16 @@
-Den v týdnu | Čas | Termín dodání 
+| Den  	| Čas  	| Limit dodání	|
+|---	|---	|---	        |
+| PO  	| < 12 	| ST  	        |
+| PO  	| 12+	| ČT        	|
+| ÚT  	| < 12 	| ČT  	        |
+| ÚT  	| 12+	| PÁ        	|
+| ST  	| < 12 	| PÁ  	        |
+| ST  	| 12+	| PO        	|
+| ČT  	| < 12 	| PO  	        |
+| ČT  	| 12+	| PO        	|
+| PÁ  	| < 12 	| PO  	        |
+| PÁ  	| 12+	| ÚT        	|
+| SO  	| < 12 	| ÚT  	        |
+| SO  	| 12+	| ÚT        	|
+| NE  	| < 12 	| ÚT  	        |
+| NE  	| 12+	| ÚT        	|
