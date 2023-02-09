@@ -1,0 +1,1 @@
+Den v týdnu | Čas | Termín dodání 
